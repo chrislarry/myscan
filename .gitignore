@@ -1,0 +1,13 @@
+# Build files
+*.o
+*.d
+/myscan
+/myscan_poll
+
+# Local network scan results
+Scan.txt
+
+# Python cache
+__pycache__/
+*.pyc
+

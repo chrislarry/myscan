@@ -1,4 +1,4 @@
-#include "nmap.h"
+#include "port_scan.h"
 
 int main(int argc, char **argv)
 {

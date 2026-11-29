@@ -1,8 +1,8 @@
-#ifndef MYSCAN_TCP_SCAN_H
-#define MYSCAN_TCP_SCAN_H
+#ifndef MYSCAN_PORT_SCAN_H
+#define MYSCAN_PORT_SCAN_H
 
-/* Historical filename only: this is a custom C TCP connect scanner, NOT
- * Nmap. No external executable, XML library, UDP, or version detection.
+/* Custom C TCP connect scanner using sockets and poll.
+ * No external executable, XML library, UDP, or version detection.
  * Compile with -D_POSIX_C_SOURCE=200809L. Initialize results to {0}, and
  * free before reuse. Partial valid results remain available on scan errors.
  */
@@ -312,4 +312,4 @@ static inline void tcp_scan_print_results(const struct tcp_scan_results *results
            results->open_count, results->closed_count, results->timeout_count,
            results->error_count, results->unscanned_count);
 }
-#endif /* MYSCAN_TCP_SCAN_H */
+#endif /* MYSCAN_PORT_SCAN_H */

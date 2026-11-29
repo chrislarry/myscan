@@ -63,7 +63,7 @@ static int fault_name(const struct sockaddr *addr, socklen_t size, char *host,
 #define TCP_SCAN_CALLOC fault_calloc
 #define TCP_SCAN_REALLOC fault_realloc
 #define TCP_SCAN_GETNAMEINFO fault_name
-#include "nmap.h"
+#include "port_scan.h"
 
 static int descriptors(void)
 {

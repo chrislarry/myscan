@@ -1,5 +1,5 @@
-#ifndef PING_H
-#define PING_H
+#ifndef MYSCAN_HOST_DISCOVERY_H
+#define MYSCAN_HOST_DISCOVERY_H
 
 /* Linux ICMP ping implementation. Compile with -D_POSIX_C_SOURCE=200809L.
  * No-reply is not proof that a device is offline.
@@ -247,4 +247,4 @@ static inline void ping_print_results(const struct ping_results *results)
         puts(results->live_ips[i]);
 }
 
-#endif /* PING_H */
+#endif /* MYSCAN_HOST_DISCOVERY_H */

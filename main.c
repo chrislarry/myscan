@@ -1,5 +1,5 @@
-#include "ping.h"
-#include "nmap.h"
+#include "host_discovery.h"
+#include "port_scan.h"
 #include "report.h"
 #include <stdlib.h>
 

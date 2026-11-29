@@ -1,7 +1,7 @@
 # Custom C TCP scanner (no Nmap)
 
-The historical filename `nmap.h` is retained at the user's request. The code
-uses only C/POSIX sockets and poll. No Nmap executable, libxml2, shell command,
+`host_discovery.h` discovers responsive hosts via ICMP.
+`port_scan.h` scans TCP ports using only C/POSIX sockets and poll. No Nmap executable, libxml2, shell command,
 UDP scan, service detection, or version probes are used.
 
 ## Build and run
@@ -27,7 +27,7 @@ Reverse names use synchronous getnameinfo(NI_NAMEREQD), not NetBIOS or mDNS
 device discovery. Missing names print `unknown`. DNS lookup duration is controlled
 by the system resolver, NOT the per-port timeout, and can delay the scan.
 
-## API in nmap.h
+## API in port_scan.h
 
 ```
 struct tcp_scan_options opts = tcp_scan_options_default();

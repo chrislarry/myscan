@@ -1,8 +1,8 @@
 #ifndef MYSCAN_REPORT_H
 #define MYSCAN_REPORT_H
 
-#include "ping.h"
-#include "nmap.h"
+#include "host_discovery.h"
+#include "port_scan.h"
 #include <fcntl.h>
 #include <sys/stat.h>
 
